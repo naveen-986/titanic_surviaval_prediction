@@ -1,0 +1,27 @@
+PassengerId,Pclass,Sex,Age,Embarked,SibSp,Parch,Fare,FamilySize,IsAlone,Title,Actual,Predicted
+554,3,male,22.0,C,0,0,7.225,1,1,Mr,Survived,Did Not Survive
+713,1,male,48.0,S,1,0,52.0,2,0,Mr,Survived,Did Not Survive
+456,3,male,29.0,C,0,0,7.8958,1,1,Mr,Survived,Did Not Survive
+298,1,female,2.0,S,1,2,151.55,4,0,Miss,Did Not Survive,Survived
+41,3,female,40.0,S,1,0,9.475,2,0,Mrs,Did Not Survive,Survived
+565,3,female,,S,0,0,8.05,1,1,Miss,Did Not Survive,Survived
+503,3,female,,Q,0,0,7.6292,1,1,Miss,Did Not Survive,Survived
+18,2,male,,S,0,0,13.0,1,1,Mr,Survived,Did Not Survive
+702,1,male,35.0,S,0,0,26.2875,1,1,Mr,Survived,Did Not Survive
+448,1,male,34.0,S,0,0,26.55,1,1,Mr,Survived,Did Not Survive
+579,3,female,,C,1,0,14.4583,2,0,Mrs,Did Not Survive,Survived
+691,1,male,31.0,S,1,0,57.0,2,0,Mr,Survived,Did Not Survive
+594,3,female,,Q,0,2,7.75,3,0,Miss,Did Not Survive,Survived
+502,3,female,21.0,Q,0,0,7.75,1,1,Miss,Did Not Survive,Survived
+56,1,male,,S,0,0,35.5,1,1,Mr,Survived,Did Not Survive
+571,2,male,62.0,S,0,0,10.5,1,1,Mr,Survived,Did Not Survive
+272,3,male,25.0,S,0,0,0.0,1,1,Mr,Survived,Did Not Survive
+24,1,male,28.0,S,0,0,35.5,1,1,Mr,Survived,Did Not Survive
+147,3,male,27.0,S,0,0,7.7958,1,1,Mr,Survived,Did Not Survive
+800,3,female,30.0,S,1,1,24.15,3,0,Mrs,Did Not Survive,Survived
+608,1,male,27.0,S,0,0,30.5,1,1,Mr,Survived,Did Not Survive
+445,3,male,,S,0,0,8.1125,1,1,Mr,Survived,Did Not Survive
+588,1,male,60.0,C,1,1,79.2,3,0,Mr,Survived,Did Not Survive
+805,3,male,27.0,S,0,0,6.975,1,1,Mr,Survived,Did Not Survive
+294,3,female,24.0,S,0,0,8.85,1,1,Miss,Did Not Survive,Survived
+200,2,female,24.0,S,0,0,13.0,1,1,Miss,Did Not Survive,Survived
